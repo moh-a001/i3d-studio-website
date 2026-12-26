@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moh-a001.github.io/i3d-studio-website/sitemap.xml
